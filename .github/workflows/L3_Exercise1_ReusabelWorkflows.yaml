@@ -1,0 +1,10 @@
+name: "Lesson 3 - Exercise 1"
+
+on:
+  workflow_dispatch:
+
+jobs:
+  reuse-workflow:
+    uses: $/.github/workflows/L3_Exercise1_ReusableWorkflows-Called.yaml
+    with:
+      actor: ${{ github.actor }}
